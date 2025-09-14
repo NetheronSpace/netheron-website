@@ -112,4 +112,9 @@
     margin-bottom: 2rem;
     text-align: center;
   }
+
+  .Footer-links {
+    flex-direction: column;
+    gap: 1.5rem; /* Aumenta el espacio vertical entre los enlaces */
+  }
 }

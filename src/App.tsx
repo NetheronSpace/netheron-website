@@ -37,7 +37,7 @@ function App() {
             </div>
           </div>
           <div className="Footer-section">
-            <h3>Contacto</h3>
+            <h3>Contact</h3>
             <p style={{ display: 'flex', alignItems: 'center' }}>
               <svg className="Footer-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 4.5h21A1.5 1.5 0 0 1 24 6v12a1.5 1.5 0 0 1-1.5 1.5h-21A1.5 1.5 0 0 1 0 18V6A1.5 1.5 0 0 1 1.5 4.5zM21 5.75H3a.25.25 0 0 0-.25.25v.445l9.06 6.12a1.75 1.75 0 0 0 2.38 0l9.06-6.12v-.445A.25.25 0 0 0 21 5.75zM22.5 18V7.596l-9.534 6.44a3.25 3.25 0 0 1-3.86 0L1.5 7.596V18a.5.5 0 0 0 .5.5h20a.5.5 0 0 0 .5-.5z"/></svg>
               <span>contact@netheron.space</span>

@@ -139,10 +139,51 @@ const DemoPage: React.FC = () => {
               <p className="Final-text" style={{maxWidth: '600px', margin: '0 auto 2.5rem auto'}}>
                 Your donation directly helps us cover server costs, invest in tools, and dedicate more time to development to reach our goal. If you believe in a more secure and private internet, please consider supporting us.
               </p>
-              <button onClick={() => alert('Our GitHub Sponsors profile is pending approval. Please check back soon!')} className="SponsorButton">
+              <button onClick={() => window.open('https://ko-fi.com/netheron', '_blank')} className="SponsorButton">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style={{width: '20px', height: '20px', marginRight: '10px'}}><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
-                Sponsor on GitHub
+                Support us on Ko-fi
               </button>
+                                          <div style={{
+                border: '1px solid rgba(255, 255, 255, 0.2)',
+                borderRadius: '12px',
+                padding: '2rem',
+                marginTop: '2rem',
+                backgroundColor: 'rgba(25, 25, 35, 0.5)',
+                boxShadow: '0 4px 15px rgba(0, 0, 0, 0.2)'
+              }}>
+                <h4 style={{ marginTop: 0, textAlign: 'center', marginBottom: '2rem', fontSize: '1.2rem' }}>Our Donor Tiers</h4>
+                <div style={{ display: 'flex', justifyContent: 'space-around', alignItems: 'flex-start', gap: '1.5rem' }}>
+                  {/* Pillar 1: Supporter */}
+                  <div style={{ flex: 1, textAlign: 'center' }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" style={{ width: '40px', height: '40px', color: '#c4b5fd', margin: '0 auto' }}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <h5 style={{ margin: '0.75rem 0 0.5rem', color: '#c4b5fd' }}>Supporter</h5>
+                    <p style={{ fontSize: '0.85rem', opacity: 0.8, margin: 0, minHeight: '50px' }}>Get your name on the Supporters' Wall.</p>
+                  </div>
+
+                  {/* Pillar 2: Early Adopter */}
+                  <div style={{ flex: 1, textAlign: 'center' }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" style={{ width: '40px', height: '40px', color: '#a78bfa', margin: '0 auto' }}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.63 2.25c-5.52 0-10.34 3.94-11.35 9.25l-4.5 7.5 4.5-7.5a11.25 11.25 0 015.84-4.08" />
+                    </svg>
+                    <h5 style={{ margin: '0.75rem 0 0.5rem', color: '#a78bfa' }}>Early Adopter</h5>
+                    <p style={{ fontSize: '0.85rem', opacity: 0.8, margin: 0, minHeight: '50px' }}>Early beta access & a 50% launch discount.</p>
+                  </div>
+
+                  {/* Pillar 3: Founding Member */}
+                  <div style={{ flex: 1, textAlign: 'center' }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" style={{ width: '40px', height: '40px', color: '#8b5cf6', margin: '0 auto' }}>
+                       <path strokeLinecap="round" strokeLinejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.31h5.418a.562.562 0 01.321.988l-4.204 3.192a.563.563 0 00-.182.635l1.578 4.87a.562.562 0 01-.812.622l-4.204-3.192a.563.563 0 00-.676 0l-4.203 3.192a.562.562 0 01-.812-.622l1.578-4.87a.563.563 0 00-.182-.635L2.49 9.988a.562.562 0 01.321-.988h5.418a.563.563 0 00.475-.31L11.48 3.5z" />
+                    </svg>
+                    <h5 style={{ margin: '0.75rem 0 0.5rem', color: '#8b5cf6' }}>Founding Member</h5>
+                    <p style={{ fontSize: '0.85rem', opacity: 0.8, margin: 0, minHeight: '50px' }}>A lifetime 25% discount & inner circle access.</p>
+                  </div>
+                </div>
+                <a href="https://ko-fi.com/netheron" target="_blank" rel="noopener noreferrer" style={{ display: 'block', marginTop: '2rem', textAlign: 'center', fontWeight: 'bold', color: '#a78bfa' }}>
+                  See Full Tiers & Benefits
+                </a>
+              </div>
             </section>
           </main>
 
@@ -152,7 +193,7 @@ const DemoPage: React.FC = () => {
                 <path d="M10.891 2.12a1.5 1.5 0 00-1.782 0l-4.5 2.25a1.5 1.5 0 00-1.109 1.415v6.43a1.5 1.5 0 00.758 1.303l4.5 2.625a1.5 1.5 0 001.5 0l4.5-2.625a1.5 1.5 0 00.758-1.303v-6.43a1.5 1.5 0 00-1.109-1.415l-4.5-2.25z" />
                 <path d="M10.891 2.12a1.5 1.5 0 00-1.782 0l-4.5 2.25a1.5 1.5 0 00-1.109 1.415v6.43a1.5 1.5 0 00.758 1.303l4.5 2.625a1.5 1.5 0 001.5 0l4.5-2.625a1.5 1.5 0 00.758-1.303v-6.43a1.5 1.5 0 00-1.109-1.415l-4.5-2.25z" />
               </svg>
-              <span>Target Launch: <strong>2026</strong></span>
+              <span>Target Launch: <strong>2026 (Beta)</strong></span>
             </div>
           </footer>
         </div>
